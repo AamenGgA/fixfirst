@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "fixfirst_repair"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

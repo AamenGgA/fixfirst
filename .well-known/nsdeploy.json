@@ -1,0 +1,18 @@
+{
+  "exports": [
+    {
+      "aliases": [
+        "fixfirst_repair",
+        "repair_concierge"
+      ],
+      "front_man": "repair_concierge",
+      "network": "fixfirst_repair",
+      "url": "fixfirst_repair"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  },
+  "protocol": "nsdeploy-link/v1"
+}

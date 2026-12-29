@@ -1,0 +1,45 @@
+:root {
+  --ink: #292524;
+  --paper: #fff7ed;
+  --accent: #9a3412;
+  --accent-2: #7c2d12;
+  --card: #ffffff;
+  --line: #fed7aa;
+  --ns-primary: #9a3412;
+  --ns-accent: #7c2d12;
+  --ns-bg: #ffffff;
+  --ns-msgbg: #fff7ed;
+}
+* { box-sizing: border-box; }
+body {
+  margin: 0; color: var(--ink); background: var(--paper);
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.55;
+}
+.hero, main, footer { max-width: 960px; margin: 0 auto; padding: 0 20px; }
+.hero { padding-top: 48px; }
+.kicker { text-transform: uppercase; letter-spacing: .12em; font-size: .8rem; color: var(--accent); font-weight: 700; }
+h1 { font-size: 3.2rem; margin: .1em 0; color: var(--accent-2); }
+.lede { font-size: 1.15rem; max-width: 42em; }
+.hero-note, .fineprint { color: #78716c; font-size: .92rem; }
+section { margin: 40px 0; }
+h2 { color: var(--accent-2); border-bottom: 2px solid var(--line); padding-bottom: 6px; }
+.grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(210px, 1fr)); gap: 14px; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 16px; }
+.card-cat { text-transform: uppercase; font-size: .72rem; letter-spacing: .1em; color: var(--accent); font-weight: 700; margin: 0; }
+.card h3 { margin: .3em 0; }
+.card-meta, .card-safe { margin: .2em 0; color: #57534e; font-size: .92rem; }
+.card-btn {
+  margin-top: 10px; background: var(--accent); color: #fff; border: 0;
+  border-radius: 8px; padding: 8px 14px; cursor: pointer; font-weight: 600;
+}
+.card-btn:disabled { background: #d6d3d1; color: #57534e; cursor: default; }
+.link-btn { background: none; border: 0; color: var(--accent); cursor: pointer; text-decoration: underline; }
+.plan-list { padding-left: 1.2em; }
+.plan-total { font-weight: 600; }
+.board-item { background: var(--card); border-left: 4px solid var(--accent); padding: 10px 14px; margin: 10px 0; border-radius: 0 8px 8px 0; }
+.board-head { font-weight: 700; margin: 0 0 4px; }
+.empty { color: #78716c; }
+.assistant { background: #fff; border: 1px solid var(--line); border-radius: 16px; padding: 20px; }
+.assistant-note { color: #78716c; font-size: .92rem; }
+footer { padding-bottom: 48px; color: #78716c; font-size: .92rem; }
+a { color: var(--accent); }
